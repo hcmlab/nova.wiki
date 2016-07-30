@@ -18,3 +18,6 @@ E.g. [K-Lite](https://www.codecguide.com/about_kl.htm) basic should do the job.
 > To install simple clone or download the project and run /bin/nova.exe
 
 All libraries/dependencies are included in the Executable (thanks to [Fody](https://github.com/Fody/Fody))
+
+
+> To compile the project by yourself we recommend using Visual Studio 2015, the solution files are included
