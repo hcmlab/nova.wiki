@@ -1,5 +1,7 @@
 The following third party open-source libraries were used for developing parts of the NovA tool:
 
+[OpenSSI](https://sourceforge.net/projects/open-ssi/)
+
 [WPFMediaKit](https://github.com/Sascha-L/WPF-MediaKit)
 
 [WriteableBitmapEx](https://github.com/teichgraf/WriteableBitmapEx/)
