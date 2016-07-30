@@ -1,6 +1,9 @@
 The following third party open-source libraries were used for developing parts of the NovA tool:
 
 [WPFMediaKit](https://github.com/Sascha-L/WPF-MediaKit)
+
 [WriteableBitmapEx](https://github.com/teichgraf/WriteableBitmapEx/)
+
 [PropertyTools](https://github.com/objorke/PropertyTools)
+
 [Avaloncontrolslib](https://avaloncontrolslib.codeplex.com)
