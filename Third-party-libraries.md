@@ -6,4 +6,4 @@ The following third party open-source libraries were used for developing parts o
 
 [PropertyTools](https://github.com/objorke/PropertyTools)
 
-[Avaloncontrolslib](https://avaloncontrolslib.codeplex.com)
+[AvalonControlsLibrary](https://avaloncontrolslib.codeplex.com)
