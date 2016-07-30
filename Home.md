@@ -1,3 +1,20 @@
-Welcome to the nova wiki!
+# Novel Open Variable Annotator Wiki Quickstart
 
-Most important information will be given here soon
+
+##Prerequisites
+
+> NovA runs on Windows 7, 8 and 10 
+
+Earlier versions haven't been tested. If you are using a Mac or Linux system, please consider using a Virtual Machine running Windows.
+
+>You might need to install a codec pack for playing encoded video/audio files properly.
+
+E.g. [K-Lite](https://www.codecguide.com/about_kl.htm) basic should do the job.
+
+>You might need to install the [.net 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17718) framework in case it is missing on your system.
+
+##Install:
+
+> To install simple download and run /bin/nova.exe
+
+All libraries/dependencies are included in the Executable (thanks to [Fody](https://github.com/Fody/Fody))
