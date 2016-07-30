@@ -15,6 +15,6 @@ E.g. [K-Lite](https://www.codecguide.com/about_kl.htm) basic should do the job.
 
 ##Install:
 
-> To install simple download and run /bin/nova.exe
+> To install simple clone or download the project and run /bin/nova.exe
 
 All libraries/dependencies are included in the Executable (thanks to [Fody](https://github.com/Fody/Fody))
