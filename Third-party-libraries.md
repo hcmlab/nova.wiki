@@ -10,6 +10,5 @@ The following third party open-source libraries were used for developing parts o
 
 [AvalonControlsLibrary](https://avaloncontrolslib.codeplex.com)
 
+[MongoDB C# Driver](https://github.com/mongodb/mongo-csharp-driver)
 
-
-https://github.com/mongodb/mongo-csharp-driver
