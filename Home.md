@@ -1,4 +1,4 @@
-# Novel Open Variable Annotator Wiki Quickstart
+# Novel Open Variable Annotator Quickstart
 
 
 ##Prerequisites
