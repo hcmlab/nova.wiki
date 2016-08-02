@@ -11,7 +11,7 @@ Earlier versions haven't been tested. If you are using a Mac or Linux system, pl
 
 E.g. [K-Lite](https://www.codecguide.com/about_kl.htm) basic should do the job.
 
->You might need to install the [.net 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17718) framework in case it is missing on your system.
+>You might need to install the [.net 4.6.1](https://www.microsoft.com/en-us/download/details.aspx?id=49981) framework in case it is missing on your system.
 
 ##Install:
 
