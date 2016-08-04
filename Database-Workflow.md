@@ -40,7 +40,7 @@ A dialogue will appear where you can select  the database/session you want to lo
 Hit ok and another window will appear with the tiers you stored for the session. Select the tier and hit ok.
 The annotations will now load in NovA.
 
-### Loading
+### Deleting
 With the Delete button you can delete the whole database, or if you selected a database you can delete single annotations. Please be aware that once deleted, they are gone forever.
 
 All annotations might of course be stored additionally to a file on a local storage.
