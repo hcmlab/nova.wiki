@@ -1,3 +1,5 @@
+**This Document is outdated and will be updated soon!**
+
 NovA now supports basic Database requests.
 
 In general it requires a [MongoDB](https://www.mongodb.com) Server running, either on a local machine or on an external Server.
