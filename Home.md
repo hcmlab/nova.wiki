@@ -1,4 +1,4 @@
-# Novel Open Variable Annotator Quickstart
+# NovA Quickstart
 
 
 ##Prerequisites
