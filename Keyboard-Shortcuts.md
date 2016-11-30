@@ -1,38 +1,71 @@
+# Shortcuts
 
-#General
-* Alt + Return  - Enter Fullscreen mode
+## General
 
-* Esc - Leave Fullscreen mode
+* 'Alt' + 'Return'
 
-* Space to Play/Pause Media
+Enter fullscreen mode
 
-#Discrete Annotation Tiers
-* Alt + LeftClick OR  W  OR  A on discrete Annotation -  change Name/Color of selected Annotation
+* 'Esc'
 
-* Del on discrete Annotation - delete selected Annotation
+Leave Fullscreen mode
 
-* W  OR  A on tier - Creates new Annotation between Signalmarker (red line) and Annomarker (green line)
+* 'Space'
 
-* Del on Tier - removes Tier
+Starts or stops playback
 
-* Q - Move Signalmarker to start and Annomarker  to end of selected Segment
+* 'Ctrl' + 'S'
 
-* E - Move Annomarker to start and Signalmarker to end of selected Segment
+Save the selected annotation tier
 
-* Alt + left/right Arrow - Move Signalmarker one frame to the left/right
+* 'T' + 'Up / Down Arrow'
 
-* Shift + Alt + left/right Arrow Move Annomarker one frame to the left/right
+Selects Next/Last tier
 
-* Pressed right Mouse button - creates Annotation
 
-* left click on Annotation - select Annotation
+## Discrete/Free Annotation Tiers
 
-* left click on Annotation corner - resize Annotation to left/right
+* '0'-'9' | 'Alt' + Left Click | 'W' | 'A' 
 
-* left click on Annotation center - move Annotation position
+Change the label name of the selected segment
 
-#Continuous Annotation Tiers
+* 'Del'
 
-* LeftCtrl - Start/Stop MouseControl on Continuous Annotation Tiers
+Delete the selected segment or if no segment is selected removes the current tier from the view
 
-* Pressed right Mouse button - manually adjust continuous Annotation
+* 'W' | 'A'
+
+Creates a new segment between the red marker and the green marker
+
+* 'Q'
+
+Moves the red marker to start and the green marker to the end of the selected segment
+
+* 'E'
+
+Moves the green marker to the start and the red marker to the end of the selected Segment
+
+* 'Alt' + 'Left / Right Arrow'
+
+Moves the red marker one frame to the left / right
+
+* 'Shift' + 'Alt' + 'Left / Right Arrow'
+
+Moves the green marker one frame to the left / right
+
+* 'Alt' + 'Up / Down Arrow'
+
+Copies the segment to the upper/lower tier
+
+* 'Ctrl + 'C'
+
+Copies the segment
+
+* 'Ctrl + 'X'
+
+Cuts the segment (copy & delete)
+
+* 'Ctrl + 'V'
+
+Pastes the segment to the green cursor position
+
