@@ -1,8 +1,6 @@
-#Database Usage 
+#Database Setup
 
 For cooperative annotation tasks or general management of annotations in a database, nova now supports [MongoDB](https://www.mongodb.com).
-
-##Setup 
 
 If you like to setup your own annotation server, you can basically need to do these 3 steps.
 
