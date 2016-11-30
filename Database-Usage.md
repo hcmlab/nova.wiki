@@ -6,12 +6,12 @@ For cooperative annotation tasks or general management of annotations in a datab
 
 If you like to setup your own annotation server, you can basically need to do these 3 steps.
 
-1.First you need a [MongoDB](https://www.mongodb.com) Server running, either on a local machine or on an external Server.
+1. First you need a [MongoDB](https://www.mongodb.com) Server running, either on a local machine or on an external Server.
 A guide on how to set up a MongoDB Server on different platforms (e.g. your local PC or an external Server) can be found in the offical [documentation](https://docs.mongodb.com/v3.2/installation/) or in  various tutorials found on google.
 
-2.You need to create an admin or root user and enable auth. A guide can be found [here](https://docs.mongodb.com/v3.2/tutorial/enable-authentication/)
+2. You need to create an admin or root user and enable auth. A guide can be found [here](https://docs.mongodb.com/v3.2/tutorial/enable-authentication/)
 
-3.Thats it, now you need to add data to your database. Media, such as videos or audio files can be stored on an external source, such as an sftp server and be referred within the database. Currently the following protocols are supported (but may get extended in the future)
+3. Thats it, now you need to add data to your database. Media, such as videos or audio files can be stored on an external source, such as an sftp server and be referred within the database. Currently the following protocols are supported (but may get extended in the future)
 
 - sftp
 - httpGet (such as Dropbox or other direct links, also needs some more testing)
