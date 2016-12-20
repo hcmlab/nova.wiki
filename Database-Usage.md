@@ -39,7 +39,7 @@ In the top row enter the server (for localhost it is "127.0.0.1:27017" by defaul
 
 Note: you can select annotations of other users, but when you save them again they will be stored under your username and possibly override your existing annotation! You can prevent the case that you accidentally edit a wrong annotation by turning on the 'Mine only' filter.
 
-Hint: as an admin you also get a little + on top of the annotation list. You can use this button to asign an existing annotation to another user. In the future we plan to assign complete new tiers to users. 
+Hint: as an admin you also get a little + on top of the annotation list. You can use this button to asign an existing annotation to another user. This way the annotation will be visible under "show mine only" when a user selects a session. In the future we plan to assign complete new tiers to users. 
 
 
 ## Save / Finish Annotation
