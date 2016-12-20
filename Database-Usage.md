@@ -1,6 +1,6 @@
 #Database Setup
 
-For cooperative annotation tasks or general management of annotations in a database, nova now supports [MongoDB](https://www.mongodb.com).
+For cooperative annotation tasks or general management of annotations in a database, nova supports [MongoDB](https://www.mongodb.com).
 
 If you like to setup your own annotation server, you can basically need to do these 3 steps.
 
@@ -13,11 +13,14 @@ A guide on how to set up a MongoDB Server on different platforms (e.g. your loca
 
 - sftp
 - httpGet (such as Dropbox or other direct links, also needs some more testing)
-- httpPost (you might to adjust the code a bit to match the parameters your dataserver requires)
+- httpPost (you might want to adjust the code a bit to match the parameters your dataserver requires)
 
 To authenticate as admin within nova, you first need to click Database->Load session from database, and enter the crendentials of your server and the login/password of the admin user you created in step 2. If everything is set up properly you should see a new menu entry in Database called Database->Admin: Manage Database. You need to authenticate again with the database when you close and reopen nova to get back to the admin menu.
 
-Within the manage database window you are able to add/delete/edit new databases (e.g. for a new corpus), and new collections (e.g. for a session within a corpus). You can add media to a session from the sources described above). Further you can assign a media type, role and userid to each media element. Users that are allowed to connect to your database can further be management with a variety of roles. 
+Within the manage database window you are able to add/delete/edit new databases (e.g. for a new corpus), and new collections (e.g. for a session within a corpus). You can add media to a session from the sources described above). Further you can assign a media type, role and userid to each media element. Users that are allowed to connect to your database can further be managed with a variety of roles. 
+
+
+
 
 This document will be updated with more details in the future.
 
