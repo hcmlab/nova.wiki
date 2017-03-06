@@ -69,3 +69,9 @@ Cuts the segment (copy & delete)
 
 Pastes the segment to the green cursor position
 
+* 'M'
+
+Bind Mouse Position to Score on Continuous track
+
+
+
