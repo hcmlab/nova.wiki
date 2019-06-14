@@ -12,5 +12,5 @@ The following third party open-source libraries were used for developing parts o
 
 [MongoDB C# Driver](https://github.com/mongodb/mongo-csharp-driver)
 
-[SharpDX] https://github.com/sharpdx/SharpDX
+[SharpDX](https://github.com/sharpdx/SharpDX)
 
